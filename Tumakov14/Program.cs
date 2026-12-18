@@ -3,7 +3,8 @@
 namespace Tumakov14
 {
     internal class Program
-    {
+    {   
+        //14.1
         // static void Main(string[] args)
         // {
         //     Console.OutputEncoding = System.Text.Encoding.UTF8;
@@ -22,11 +23,21 @@ namespace Tumakov14
             Rational r = new Rational(1, 2);
             Console.WriteLine("Число: " + r);
 
-            object[] attrs = typeof(Rational).GetCustomAttributes(typeof(DeveloperInfoAttribute), false);
-            foreach (DeveloperInfoAttribute a in attrs)
+            // object[] attrs = typeof(Rational).GetCustomAttributes(typeof(DeveloperInfoAttribute), false);
+            // foreach (DeveloperInfoAttribute a in attrs)
+            // {
+            //     Console.WriteLine("Разработчик: " + a.Developer + ", дата: " + (a.Date ?? "не указана"));
+            // }
+
+            //dz14.1
+            object[] info = typeof(BankAccount71).GetCustomAttributes(typeof(AuthorInfoAttribute), false);
+            foreach (AuthorInfoAttribute a in info)
             {
-                Console.WriteLine("Разработчик: " + a.Developer + ", дата: " + (a.Date ?? "не указана"));
+                Console.WriteLine("Разработчик: " + a.Developer + ", организация: " + a.Organization);
             }
         }
+
+        
+        
     }
 }
