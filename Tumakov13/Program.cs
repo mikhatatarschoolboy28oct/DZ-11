@@ -24,6 +24,16 @@ namespace Tumakov13
             {
                 Console.WriteLine(t.Date + " " + t.Amount);
             }
+
+            Console.WriteLine();
+            Console.WriteLine("Через индексатор:");
+            Console.WriteLine("Первая операция: " + account[0].Amount);
+            Console.WriteLine("Вторая операция: " + account[1].Amount);
+
+            for (int i = 0; i < account.Transactions.Count; i++)
+            {
+                Console.WriteLine(i + ": " + account[i].Date + " " + account[i].Amount);
+            }
         }
     }
 }

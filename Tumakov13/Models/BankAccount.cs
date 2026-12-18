@@ -48,6 +48,11 @@ namespace Tumakov13
             get { return transactions; }
         }
 
+        public BankTransaction this[int index]
+        {
+            get { return transactions[index]; }
+        }
+
         public override string ToString()
         {
             return "Счёт №" + Number + ", держатель: " + Holder + ", тип: " + Type + ", баланс: " + balance;
