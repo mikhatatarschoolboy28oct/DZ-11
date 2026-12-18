@@ -34,6 +34,13 @@ namespace Tumakov13
             {
                 Console.WriteLine(i + ": " + account[i].Date + " " + account[i].Amount);
             }
+
+            BankAccount71 acc = new BankAccount71();
+            acc.AccountNumber = "40817810";
+            acc.Balance = 2500.5m;
+            acc.AccountType = AccountType71.Сберегательный;
+            acc.Print();
+            Console.WriteLine("Баланс через свойство: " + acc.Balance);
         }
     }
 }
